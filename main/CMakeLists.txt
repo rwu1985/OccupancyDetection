@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi.c"
+        "ble_scanner.c"
+        "device_tracker.c"
+        "occupancy.c"
+        "kalman.c"
+        "web_server.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        bt
+        esp_http_server
+        mdns
+        esp_wifi
+        nvs_flash
+        esp_netif
+        esp_event
+        json
+    EMBED_TXTFILES
+        "dashboard.html"
+)
